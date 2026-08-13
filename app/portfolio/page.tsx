@@ -1,17 +1,24 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Kevin — Web Designer & Developer",
+  description: "Conversion-focused websites for ambitious businesses worldwide. Based near Paris, France.",
+};
+
 const work = [
-  { href: "/", tag: "Artisan · Génération de leads", title: "Atelier Nova", text: "Site premium de rénovation avec formulaire de devis.", cls: "pf-art nova" },
-  { href: "/bistro-luma", tag: "Restaurant · Réservation", title: "Bistro Luma", text: "Une adresse méditerranéenne pensée pour remplir les tables.", cls: "pf-art luma" },
-  { href: "/pulse-coach", tag: "Coaching · Conversion", title: "Pulse Coaching", text: "Landing page énergique pour vendre un accompagnement.", cls: "pf-art pulse" },
+  { href: "/", tag: "CONSTRUCTION · LEAD GENERATION", title: "Atelier Nova", text: "A premium renovation website designed to turn visitors into qualified leads.", cls: "pf-art nova" },
+  { href: "/bistro-luma", tag: "RESTAURANT · BOOKINGS", title: "Bistro Luma", text: "A vibrant Mediterranean restaurant experience built to fill tables.", cls: "pf-art luma" },
+  { href: "/pulse-coach", tag: "COACHING · CONVERSION", title: "Pulse Coaching", text: "A high-energy landing page that turns motivation into action.", cls: "pf-art pulse" },
 ];
 
 export default function Portfolio() {
   return <main className="portfolio-page">
-    <header className="pf-nav"><a href="#top" className="pf-logo">K<span>+</span></a><nav><a href="#projets">Projets</a><a href="#offre">Offre</a><a href="mailto:contact@studio-k.fr">Contact</a></nav><a className="pf-pill" href="mailto:contact@studio-k.fr">Parler de votre projet</a></header>
-    <section className="pf-hero" id="top"><div><p className="pf-kicker">Studio digital indépendant · France</p><h1>Des sites qui donnent<br />envie de <em>cliquer.</em></h1><p>Je conçois des expériences web rapides, modernes et pensées pour transformer vos visiteurs en clients.</p><a href="#projets" className="pf-main-btn">Découvrir mes projets ↓</a></div><div className="pf-orbit"><span>STRATÉGIE</span><span>DESIGN</span><span>WEB</span><b>K</b></div></section>
-    <section className="pf-strip"><span>Sites vitrines</span><i>✦</i><span>Landing pages</span><i>✦</i><span>Identité digitale</span><i>✦</i><span>Livraison rapide</span></section>
-    <section className="pf-work" id="projets"><div className="pf-title"><p>PROJETS SÉLECTIONNÉS · 2026</p><h2>Du concret, pas<br />des promesses.</h2></div><div className="pf-grid">{work.map((item, i) => <a href={item.href} className={`pf-card ${i === 0 ? "wide" : ""}`} key={item.href}><div className={item.cls}><b>{item.title.charAt(0)}</b><span>Voir le site ↗</span></div><small>{item.tag}</small><h3>{item.title}</h3><p>{item.text}</p></a>)}</div></section>
-    <section className="pf-offer" id="offre"><div><p>UNE OFFRE SIMPLE</p><h2>Votre site professionnel,<br />sans prise de tête.</h2></div><ol><li><b>01</b><span><strong>On cadre</strong>Un échange pour comprendre votre activité et vos objectifs.</span></li><li><b>02</b><span><strong>Je crée</strong>Design, textes et développement réunis au même endroit.</span></li><li><b>03</b><span><strong>Vous vendez</strong>Un site prêt à être partagé et à recevoir des prospects.</span></li></ol></section>
-    <section className="pf-cta"><p>UN PROJET EN TÊTE ?</p><h2>Faisons quelque chose<br /><em>d’utile et de beau.</em></h2><a href="mailto:contact@studio-k.fr">Me contacter →</a></section>
-    <footer className="pf-footer"><b>STUDIO K+</b><span>Sites web pour indépendants et entreprises locales.</span><small>© 2026 · Portfolio de démonstration</small></footer>
+    <header className="pf-nav"><a href="#top" className="pf-logo">K<span>+</span></a><nav><a href="#work">Work</a><a href="#services">Services</a><a href="#contact">Contact</a></nav><a className="pf-pill" href="https://wa.me/33781717281">Start a project</a></header>
+    <section className="pf-hero" id="top"><div><p className="pf-kicker">KEVIN · WEB DESIGNER & DEVELOPER · PARIS</p><h1>Websites people<br />want to <em>click.</em></h1><p>I design fast, modern websites that help ambitious businesses look credible, stand out and turn visitors into customers — anywhere in the world.</p><div className="pf-hero-buttons"><a href="#work" className="pf-main-btn">Explore my work ↓</a><a href="https://wa.me/33781717281" className="pf-text-btn">Let&apos;s talk on WhatsApp →</a></div><small className="pf-available"><i /> Available for international projects</small></div><div className="pf-orbit"><span>STRATEGY</span><span>DESIGN</span><span>WEB</span><b>K</b></div></section>
+    <section className="pf-strip"><span>Business websites</span><i>✦</i><span>Landing pages</span><i>✦</i><span>Digital identity</span><i>✦</i><span>Fast delivery</span></section>
+    <section className="pf-work" id="work"><div className="pf-title"><p>SELECTED PROJECTS · 2026</p><h2>Real work.<br />Real impact.</h2></div><div className="pf-grid">{work.map((item, i) => <a href={item.href} className={`pf-card ${i === 0 ? "wide" : ""}`} key={item.href}><div className={item.cls}><b>{item.title.charAt(0)}</b><span>View project ↗</span></div><small>{item.tag}</small><h3>{item.title}</h3><p>{item.text}</p></a>)}</div></section>
+    <section className="pf-offer" id="services"><div><p>A SIMPLE PROCESS</p><h2>Your professional website,<br />without the headache.</h2></div><ol><li><b>01</b><span><strong>We define</strong>A focused call to understand your business, audience and goals.</span></li><li><b>02</b><span><strong>I create</strong>Strategy, copy, design and development — handled in one place.</span></li><li><b>03</b><span><strong>You grow</strong>A polished website ready to share and bring in new opportunities.</span></li></ol></section>
+    <section className="pf-cta" id="contact"><p>HAVE A PROJECT IN MIND?</p><h2>Let&apos;s build something<br /><em>useful and memorable.</em></h2><div className="pf-contact-actions"><a href="https://wa.me/33781717281">WhatsApp me →</a><a href="mailto:Kngouleu@gmail.com">Send an email →</a></div><div className="pf-contact-details"><span><small>EMAIL</small>Kngouleu@gmail.com</span><span><small>PHONE / WHATSAPP</small>+33 7 81 71 72 81</span><span><small>BASE</small>Melun / Paris, France · Worldwide</span></div></section>
+    <footer className="pf-footer"><b>KEVIN K+</b><span>Conversion-focused websites for businesses worldwide.</span><small>© 2026 · Melun / Paris, France</small></footer>
   </main>;
 }
