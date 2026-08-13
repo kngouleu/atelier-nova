@@ -12,7 +12,7 @@ const solutions = [
 ];
 
 const work = [
-  { href: "/", tag: "LEAD GENERATION", title: "Atelier Nova", need: "Help a renovation company explain its services and collect detailed quote requests.", built: "Service pages, trust signals and a guided project enquiry flow.", cls: "pf-art nova" },
+  { href: "/atelier-nova", tag: "LEAD GENERATION", title: "Atelier Nova", need: "Help a renovation company explain its services and collect detailed quote requests.", built: "Service pages, trust signals and a guided project enquiry flow.", cls: "pf-art nova" },
   { href: "/bistro-luma", tag: "RESTAURANT BOOKINGS", title: "Bistro Luma", need: "Help diners understand the concept, discover the menu and reach a reservation action quickly.", built: "Mobile-first menu, restaurant story and direct booking journey.", cls: "pf-art luma" },
   { href: "/pulse-coach", tag: "COACHING SALES", title: "Pulse Coaching", need: "Turn a coaching offer into a clear path from interest to first conversation.", built: "Offer explanation, method and a consultation call-to-action.", cls: "pf-art pulse" },
 ];

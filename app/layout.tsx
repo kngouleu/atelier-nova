@@ -6,11 +6,11 @@ const sans = Geist({ variable: "--font-sans", subsets: ["latin"] });
 const mono = Geist_Mono({ variable: "--font-mono", subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Atelier Nova — Rénovation intérieure à Lyon",
-  description: "Artisan rénovation tous corps d'état à Lyon. Devis gratuit et réponse sous 24 heures.",
+  title: "Vantelo — Digital tools for real business needs",
+  description: "Websites and simple digital tools that help businesses get contacted, booked and paid.",
   icons: { icon: "/favicon.svg", shortcut: "/favicon.svg" },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang="fr"><body className={`${sans.variable} ${mono.variable}`}>{children}</body></html>;
+  return <html lang="en"><body className={`${sans.variable} ${mono.variable}`}>{children}</body></html>;
 }
