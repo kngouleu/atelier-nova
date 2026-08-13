@@ -1,0 +1,11 @@
+export default function PulseCoach() {
+  return <main className="pulse-page">
+    <header className="pulse-nav"><a className="pulse-logo" href="/pulse-coach">PULSE<span>//</span></a><nav><a href="#methode">Méthode</a><a href="#resultats">Résultats</a><a href="#programme">Programme</a></nav><a className="pulse-top" href="#contact">Session découverte</a></header>
+    <section className="pulse-hero"><div><p>COACHING SPORTIF · EN LIGNE & PARIS</p><h1>PLUS FORT.<br /><em>POUR DE VRAI.</em></h1><p>Un coaching construit autour de ta vie, pas l’inverse. Entraînement, nutrition et suivi humain pour des résultats qui durent.</p><div className="pulse-actions"><a href="#contact">Commencer maintenant →</a><span>★★★★★ <small>4,9 · 120+ coachés</small></span></div></div><div className="pulse-visual"><i>⚡</i><b>12</b><span>SEMAINES<br />POUR CHANGER</span></div></section>
+    <section className="pulse-stats" id="resultats"><div><b>92%</b><span>atteignent leur objectif</span></div><div><b>−8 kg</b><span>perte moyenne constatée</span></div><div><b>4,9/5</b><span>note des accompagnements</span></div></section>
+    <section className="pulse-method" id="methode"><p>LA MÉTHODE PULSE</p><h2>Pas de recette miracle.<br />Un système qui fonctionne.</h2><div><article><b>01</b><h3>Plan sur mesure</h3><p>Un programme adapté à ton niveau, ton matériel et ton emploi du temps.</p></article><article><b>02</b><h3>Suivi chaque semaine</h3><p>Des ajustements réguliers et des réponses rapides quand tu bloques.</p></article><article><b>03</b><h3>Habitudes durables</h3><p>Tu comprends quoi faire, comment le faire et surtout pourquoi.</p></article></div></section>
+    <section className="pulse-proof" id="programme"><blockquote>« En 12 semaines, j’ai retrouvé une énergie que je pensais perdue. Le programme est exigeant, mais jamais culpabilisant. »</blockquote><p><b>MAXIME, 31 ANS</b><span>−11 kg · objectif atteint</span></p></section>
+    <section className="pulse-cta" id="contact"><div><p>PRÊT À PASSER À L’ACTION ?</p><h2>Ta première victoire<br />commence aujourd’hui.</h2></div><a href="mailto:coach@pulse-training.fr">Réserver ma session gratuite →</a></section>
+    <footer className="pulse-footer"><a href="/portfolio">← Portfolio</a><b>PULSE//</b><small>Concept de démonstration</small></footer>
+  </main>;
+}
