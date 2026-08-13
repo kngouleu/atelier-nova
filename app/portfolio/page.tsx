@@ -24,7 +24,7 @@ const projects = [
 export default function Portfolio(){
   const [lang,setLang]=useState<Lang>("en");
   useEffect(()=>{const saved=localStorage.getItem("vantelo-language");if(saved==="fr"||saved==="en")setLang(saved)},[]);
-  const toggle=()=>setLang(current=>{const next=current==="en"?"fr":"en";localStorage.setItem("vantelo-language",next);document.documentElement.lang=next;return next});
+  const toggle=()=>setLang(current=>{const next=current==="en"?"fr":"en";localStorage.setItem("vantelo-language",next);document.documentElement.lang=next;window.dispatchEvent(new CustomEvent("vantelo-language",{detail:next}));return next});
   const t=copy[lang];
   return <main className="portfolio-page pf-v2">
     <header className="pf-nav"><a href="#top" className="pf-logo">VANTELO<span>●</span></a><nav>{t.nav.map((x,i)=><a key={x} href={["#solutions","#work","#process","#contact"][i]}>{x}</a>)}</nav><div className="pf-nav-actions"><button className="pf-lang" onClick={toggle}>{t.switch}</button><a className="pf-pill" href="https://wa.me/33781717281">{t.cta}</a></div></header>
