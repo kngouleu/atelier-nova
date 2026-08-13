@@ -6,7 +6,7 @@ type Lead = { id:number; name:string; email:string; company:string; need:string;
 
 export default async function Requests(){
   const user=await requireChatGPTUser("/requests");
-  const owners=["kngouleu@gmail.com","ngouleu@gmail.com"];
+  const owners=["vantelostudio@gmail.com","kngouleu@gmail.com","ngouleu@gmail.com"];
   if(!owners.includes(user.email.toLowerCase())) return <main className="requests-page"><h1>Access denied</h1></main>;
   await env.DB.prepare("CREATE TABLE IF NOT EXISTS leads (id INTEGER PRIMARY KEY AUTOINCREMENT, name TEXT NOT NULL, email TEXT NOT NULL, company TEXT NOT NULL DEFAULT '', need TEXT NOT NULL, budget TEXT NOT NULL, timeline TEXT NOT NULL, language TEXT NOT NULL DEFAULT 'en', status TEXT NOT NULL DEFAULT 'new', created_at TEXT NOT NULL)").run();
   const result=await env.DB.prepare("SELECT * FROM leads ORDER BY created_at DESC LIMIT 200").all<Lead>();

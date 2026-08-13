@@ -7,9 +7,9 @@ const sans = Geist({ variable: "--font-sans", subsets: ["latin"] });
 const mono = Geist_Mono({ variable: "--font-mono", subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Vantelo — Digital tools for real business needs",
+  title: "Vantelo Studio — Digital tools for real business needs",
   description: "Websites and simple digital tools that help businesses get contacted, booked and paid.",
-  icons: { icon: "/favicon.svg", shortcut: "/favicon.svg" },
+  icons: { icon: "/vantelo-studio-avatar.png", shortcut: "/vantelo-studio-avatar.png", apple: "/vantelo-studio-avatar.png" },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
